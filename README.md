@@ -18,12 +18,12 @@ Here are some ideas to get you started:
 <!-- BOT_START -->
 | Topic | Solved | Progress |
 | :--- | :---: | :--- |
-| **Cpp** | 0 / 15 | `░░░░░░░░░░` 0% |
+| **Cpp** | 1 / 15 | `█░░░░░░░░░` 7% |
 | **Java** | 0 / 15 | `░░░░░░░░░░` 0% |
 | **PHP** | 0 / 10 | `░░░░░░░░░░` 0% |
 | **React** | 0 / 15 | `░░░░░░░░░░` 0% |
 | **NodeJS** | 0 / 15 | `░░░░░░░░░░` 0% |
 | **PostgreSQL** | 0 / 20 | `░░░░░░░░░░` 0% |
 
-*Last auto-updated: 06 Dec 2026, 04:15 PM IST*
+*Last auto-updated: 06 Dec 2026, 04:38 PM IST*
 <!-- BOT_END -->
