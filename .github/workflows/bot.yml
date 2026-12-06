@@ -1,0 +1,45 @@
+# Name shown inside your repository's Actions tab
+name: Auto Update Profile Stats
+
+# 1. WHEN this workflow runs
+on:
+  schedule:
+    # Runs automatically every night at 11:00 PM IST (17:30 UTC)
+    - cron: '30 17 * * *'
+  # Lets you trigger the workflow manually with 1 click in the Actions tab
+  workflow_dispatch:
+
+# 2. PERMISSIONS needed so the bot can save changes to README.md
+permissions:
+  contents: write
+
+# 3. TASKS to execute on GitHub's cloud computer
+jobs:
+  update:
+    # Spin up a fresh, temporary Ubuntu Linux virtual machine
+    runs-on: ubuntu-latest
+
+    steps:
+      # Step A: Download your repository files onto the temporary machine
+      - name: Get repository files
+        uses: actions/checkout@v4
+
+      # Step B: Execute your PHP script to count files and update README.md
+      - name: Run PHP script
+        run: php update.php
+
+      # Step C: Commit and push the updated README.md back to your profile
+      - name: Save updated README
+        run: |
+          # Set Git's official bot name and email (required before any git commit)
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          # Stage the updated README.md file
+          git add README.md
+
+          # Save a snapshot if README.md changed (or exit cleanly if nothing changed)
+          git commit -m "Update coding stats" || exit 0
+
+          # Upload the saved changes back to your GitHub repository
+          git push
