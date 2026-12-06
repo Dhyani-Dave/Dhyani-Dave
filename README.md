@@ -16,5 +16,14 @@ Here are some ideas to get you started:
 -->
 ### 📊 Live Practice & Coding Tracker
 <!-- BOT_START -->
-Waiting for first run...
+| Topic | Solved | Progress |
+| :--- | :---: | :--- |
+| **Cpp** | 0 / 15 | `░░░░░░░░░░` 0% |
+| **Java** | 0 / 15 | `░░░░░░░░░░` 0% |
+| **PHP** | 0 / 10 | `░░░░░░░░░░` 0% |
+| **React** | 0 / 15 | `░░░░░░░░░░` 0% |
+| **NodeJS** | 0 / 15 | `░░░░░░░░░░` 0% |
+| **PostgreSQL** | 0 / 20 | `░░░░░░░░░░` 0% |
+
+*Last auto-updated: 06 Dec 2026, 04:15 PM IST*
 <!-- BOT_END -->
